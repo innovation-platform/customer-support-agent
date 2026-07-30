@@ -1,0 +1,62 @@
+{
+  "CUST1001": {
+    "name": "Thanmai",
+    "email": "thanmai@example.com",
+    "phone": "9876543210",
+    "orders": [
+      {
+        "order_id": "ORD1001",
+        "item": "Wireless Mouse",
+        "quantity": 1,
+        "price": 1499,
+        "status": "Out for Delivery",
+        "tracking": {
+          "tracking_id": "TRK1001",
+          "carrier": "BlueDart",
+          "expected_delivery": "2026-08-02"
+        },
+        "payment_method": "UPI",
+        "return_eligible": true,
+        "refund_status": "Not Applicable"
+      },
+      {
+        "order_id": "ORD1002",
+        "item": "Mechanical Keyboard",
+        "quantity": 1,
+        "price": 4499,
+        "status": "Delivered",
+        "tracking": {
+          "tracking_id": "TRK1002",
+          "carrier": "Delhivery",
+          "expected_delivery": "2026-07-25"
+        },
+        "payment_method": "Credit Card",
+        "return_eligible": true,
+        "refund_status": "Not Applicable"
+      }
+    ]
+  },
+
+  "CUST1002": {
+    "name": "Alex",
+    "email": "alex@example.com",
+    "phone": "9988776655",
+    "orders": [
+      {
+        "order_id": "ORD2001",
+        "item": "27-inch Monitor",
+        "quantity": 1,
+        "price": 18999,
+        "status": "Shipped",
+        "tracking": {
+          "tracking_id": "TRK2001",
+          "carrier": "DTDC",
+          "expected_delivery": "2026-08-03"
+        },
+        "payment_method": "Net Banking",
+        "return_eligible": false,
+        "refund_status": "Not Applicable"
+      }
+    ]
+  }
+}
